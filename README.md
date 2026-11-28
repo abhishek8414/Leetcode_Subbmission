@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0031-next-permutation) |
+| [0061-rotate-list](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0061-rotate-list) |
 | [0189-rotate-array](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0189-rotate-array) |
 ## Recursion
 |  |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0024-swap-nodes-in-pairs) |
+| [0061-rotate-list](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0061-rotate-list) |
 ## Binary Search
 |  |
 | ------- |

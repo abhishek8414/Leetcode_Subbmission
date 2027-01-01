@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0022-generate-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0043-multiply-strings](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0044-wildcard-matching) |
 | [0065-valid-number](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0065-valid-number) |
 ## Backtracking
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0012-integer-to-roman) |
+| [0043-multiply-strings](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0043-multiply-strings) |
 | [0189-rotate-array](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0509-fibonacci-number) |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/0059-spiral-matrix-ii) |
 | [1518-water-bottles](https://github.com/abhishek8414/Leetcode_Subbmission/tree/master/1518-water-bottles) |
